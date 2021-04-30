@@ -1,13 +1,12 @@
 GET /
 
-Response: The list of all courses in the database
+**Response**: The list of all courses in the database
 
 ***
 
 GET /search/<<string:text>>
 
 **Request parameters:** text (type - string): name of the course to search in the database
-
 
 **Response:** The course with the name provided in the request
 
@@ -44,13 +43,24 @@ All fields are required
 ***
 POST /update/<<int:id>>
 
-**Request parameters:**
-**Response:**
+**Request parameters:** ID (type - integer): ID of the course
+```
+	{ 
+	"Course Name": "Text", 
+	"Date start": "dd/mm/yyyy", 
+	"Date end": "dd/mm/yyyy", 
+	"Number of lectures": Integer 
+	}
+```
+At least 1 attribute have to be provided
+
+**Response:** Updates course according to the provided ID
 
 ***
 DELETE /delete/<<int:id>>
 
 **Request parameters:** ID (type - integer): ID of the course
+
 **Response:** Deletes the course according to the provided ID
 
 ***
